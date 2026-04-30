@@ -1,0 +1,34 @@
+[
+  {
+    "id": "CPTtfc2pfcs",
+    "query": "BYD Song Plus SUV car",
+    "description": null,
+    "alt_description": "a close up of the front of a blue and white car",
+    "width": 6000,
+    "height": 4000,
+    "selected_url": "https://images.unsplash.com/photo-1694027651012-cb09072e252e?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxCWUQlMjBTb25nJTIwUGx1cyUyMFNVViUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjUxfDA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-close-up-of-the-front-of-a-blue-and-white-car-CPTtfc2pfcs",
+    "download_location": "https://api.unsplash.com/photos/CPTtfc2pfcs/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxCWUQlMjBTb25nJTIwUGx1cyUyMFNVViUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjUxfDA",
+    "photographer_name": "Michael Förtsch",
+    "photographer_username": "michael_f",
+    "photographer_profile": "https://unsplash.com/@michael_f",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/byd-song-plus-suv/01-CPTtfc2pfcs-a-close-up-of-the-front-of-a-blue-and-white-car.jpg",
+    "downloaded_at": "2026-04-26T14:04:14Z"
+  },
+  {
+    "id": "6C0CPEYI3T0",
+    "query": "BYD Song Plus SUV car",
+    "description": null,
+    "alt_description": "a group of people standing around a display of cars",
+    "width": 5184,
+    "height": 3456,
+    "selected_url": "https://images.unsplash.com/photo-1654246883355-d79160b61db5?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxCWUQlMjBTb25nJTIwUGx1cyUyMFNVViUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjUxfDA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-group-of-people-standing-around-a-display-of-cars-6C0CPEYI3T0",
+    "download_location": "https://api.unsplash.com/photos/6C0CPEYI3T0/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxCWUQlMjBTb25nJTIwUGx1cyUyMFNVViUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjUxfDA",
+    "photographer_name": "P. L.",
+    "photographer_username": "partrickl",
+    "photographer_profile": "https://unsplash.com/@partrickl",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/byd-song-plus-suv/02-6C0CPEYI3T0-a-group-of-people-standing-around-a-display-of-c.jpg",
+    "downloaded_at": "2026-04-26T14:04:18Z"
+  }
+]

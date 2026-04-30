@@ -1,0 +1,34 @@
+[
+  {
+    "id": "hNaAwdHDcdI",
+    "query": "Tesla Model 3 car",
+    "description": null,
+    "alt_description": "a white car parked in front of a graffiti covered wall",
+    "width": 3600,
+    "height": 2400,
+    "selected_url": "https://images.unsplash.com/photo-1696448415568-c46ad1412839?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxUZXNsYSUyME1vZGVsJTIwMyUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMTUwfDA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-white-car-parked-in-front-of-a-graffiti-covered-wall-hNaAwdHDcdI",
+    "download_location": "https://api.unsplash.com/photos/hNaAwdHDcdI/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxUZXNsYSUyME1vZGVsJTIwMyUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMTUwfDA",
+    "photographer_name": "Pontus Jerand Wernhammar",
+    "photographer_username": "jerandwernhammar",
+    "photographer_profile": "https://unsplash.com/@jerandwernhammar",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/tesla-model-3/01-hNaAwdHDcdI-a-white-car-parked-in-front-of-a-graffiti-covere.jpg",
+    "downloaded_at": "2026-04-26T14:02:34Z"
+  },
+  {
+    "id": "vlTbjBj-Ja4",
+    "query": "Tesla Model 3 car",
+    "description": null,
+    "alt_description": "a white sports car parked in front of a building",
+    "width": 3600,
+    "height": 2400,
+    "selected_url": "https://images.unsplash.com/photo-1696448415521-8f4dfa2e2591?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxUZXNsYSUyME1vZGVsJTIwMyUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMTUwfDA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-white-sports-car-parked-in-front-of-a-building-vlTbjBj-Ja4",
+    "download_location": "https://api.unsplash.com/photos/vlTbjBj-Ja4/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxUZXNsYSUyME1vZGVsJTIwMyUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMTUwfDA",
+    "photographer_name": "Pontus Jerand Wernhammar",
+    "photographer_username": "jerandwernhammar",
+    "photographer_profile": "https://unsplash.com/@jerandwernhammar",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/tesla-model-3/02-vlTbjBj-Ja4-a-white-sports-car-parked-in-front-of-a-building.jpg",
+    "downloaded_at": "2026-04-26T14:02:38Z"
+  }
+]

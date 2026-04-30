@@ -1,0 +1,13 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#152024"/>
+  <circle cx="990" cy="144" r="240" fill="#87D3A4" fill-opacity="0.15"/>
+  <circle cx="210" cy="656" r="300" fill="#F0B45F" fill-opacity="0.16"/>
+  <rect x="138" y="390" width="786" height="150" rx="40" fill="#F3F6F2"/>
+  <path d="M244 282H654C726.316 282 791.69 321.373 826 388H194C210 330 224 282 244 282Z" fill="#F3F6F2"/>
+  <circle cx="320" cy="564" r="82" fill="#152024"/>
+  <circle cx="320" cy="564" r="38" fill="#F3F6F2"/>
+  <circle cx="806" cy="564" r="82" fill="#152024"/>
+  <circle cx="806" cy="564" r="38" fill="#F3F6F2"/>
+  <text x="140" y="160" fill="#F3F6F2" font-size="64" font-family="Arial, PingFang SC, sans-serif">UTILITY SERIES</text>
+  <text x="140" y="242" fill="#87D3A4" font-size="106" font-family="Arial, PingFang SC, sans-serif">SUV & MPV</text>
+</svg>

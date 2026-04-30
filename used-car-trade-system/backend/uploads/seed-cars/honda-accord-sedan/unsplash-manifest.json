@@ -1,0 +1,34 @@
+[
+  {
+    "id": "EsVrwFuIZNI",
+    "query": "Honda Accord sedan car",
+    "description": null,
+    "alt_description": "A beige sedan parked against a green hedge.",
+    "width": 6000,
+    "height": 4000,
+    "selected_url": "https://images.unsplash.com/photo-1758330713825-2a8e3d3167fe?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxIb25kYSUyMEFjY29yZCUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIwOTF8MA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-beige-sedan-parked-against-a-green-hedge-EsVrwFuIZNI",
+    "download_location": "https://api.unsplash.com/photos/EsVrwFuIZNI/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxIb25kYSUyMEFjY29yZCUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIwOTF8MA",
+    "photographer_name": "Karthik Vadlamani",
+    "photographer_username": "freeze_zone",
+    "photographer_profile": "https://unsplash.com/@freeze_zone",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/honda-accord-sedan/01-EsVrwFuIZNI-a-beige-sedan-parked-against-a-green-hedge.jpg",
+    "downloaded_at": "2026-04-26T14:01:57Z"
+  },
+  {
+    "id": "LzIVYH5tF6E",
+    "query": "Honda Accord sedan car",
+    "description": null,
+    "alt_description": "a red car parked next to a white car",
+    "width": 6000,
+    "height": 4000,
+    "selected_url": "https://images.unsplash.com/photo-1681284713368-f1ec7feba5e3?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxIb25kYSUyMEFjY29yZCUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIwOTF8MA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-red-car-parked-next-to-a-white-car-LzIVYH5tF6E",
+    "download_location": "https://api.unsplash.com/photos/LzIVYH5tF6E/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxIb25kYSUyMEFjY29yZCUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIwOTF8MA",
+    "photographer_name": "Aldward Castillo",
+    "photographer_username": "aldwardcv31",
+    "photographer_profile": "https://unsplash.com/@aldwardcv31",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/honda-accord-sedan/02-LzIVYH5tF6E-a-red-car-parked-next-to-a-white-car.jpg",
+    "downloaded_at": "2026-04-26T14:02:03Z"
+  }
+]

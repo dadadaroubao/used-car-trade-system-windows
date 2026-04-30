@@ -1,0 +1,34 @@
+[
+  {
+    "id": "97PU3_2nRK0",
+    "query": "Toyota Camry sedan car",
+    "description": null,
+    "alt_description": "a black and white photo of a car parked in a parking lot",
+    "width": 4912,
+    "height": 3264,
+    "selected_url": "https://images.unsplash.com/photo-1697261340926-94c90baf81c7?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxUb3lvdGElMjBDYW1yeSUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIxMjR8MA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-black-and-white-photo-of-a-car-parked-in-a-parking-lot-97PU3_2nRK0",
+    "download_location": "https://api.unsplash.com/photos/97PU3_2nRK0/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxUb3lvdGElMjBDYW1yeSUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIxMjR8MA",
+    "photographer_name": "Jigar Patel",
+    "photographer_username": "8jigarpatel",
+    "photographer_profile": "https://unsplash.com/@8jigarpatel",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/toyota-camry-sedan/01-97PU3_2nRK0-a-black-and-white-photo-of-a-car-parked-in-a-par.jpg",
+    "downloaded_at": "2026-04-26T14:02:07Z"
+  },
+  {
+    "id": "Q-S3rOCJX94",
+    "query": "Toyota Camry sedan car",
+    "description": "Avalon",
+    "alt_description": "a silver car parked on the side of a road",
+    "width": 5677,
+    "height": 3785,
+    "selected_url": "https://images.unsplash.com/photo-1657872737697-737a2d123ef2?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxUb3lvdGElMjBDYW1yeSUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIxMjR8MA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-silver-car-parked-on-the-side-of-a-road-Q-S3rOCJX94",
+    "download_location": "https://api.unsplash.com/photos/Q-S3rOCJX94/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxUb3lvdGElMjBDYW1yeSUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIxMjR8MA",
+    "photographer_name": "NAM CZ",
+    "photographer_username": "czon00",
+    "photographer_profile": "https://unsplash.com/@czon00",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/toyota-camry-sedan/02-Q-S3rOCJX94-avalon.jpg",
+    "downloaded_at": "2026-04-26T14:02:11Z"
+  }
+]

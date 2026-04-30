@@ -1,0 +1,18 @@
+[
+  {
+    "id": "tpNYDmEeY4w",
+    "query": "Xpeng P7 electric sedan car",
+    "description": "future ev car concept",
+    "alt_description": "The interior of a futuristic car is shown",
+    "width": 6495,
+    "height": 4330,
+    "selected_url": "https://images.unsplash.com/photo-1719891940645-84c490dd1405?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxYcGVuZyUyMFA3JTIwZWxlY3RyaWMlMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjE4fDA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/the-interior-of-a-futuristic-car-is-shown-tpNYDmEeY4w",
+    "download_location": "https://api.unsplash.com/photos/tpNYDmEeY4w/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxYcGVuZyUyMFA3JTIwZWxlY3RyaWMlMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjE4fDA",
+    "photographer_name": "I'M ZION",
+    "photographer_username": "ziontech",
+    "photographer_profile": "https://unsplash.com/@ziontech",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/xpeng-p7-electric-sedan/01-tpNYDmEeY4w-future-ev-car-concept.jpg",
+    "downloaded_at": "2026-04-26T14:03:41Z"
+  }
+]

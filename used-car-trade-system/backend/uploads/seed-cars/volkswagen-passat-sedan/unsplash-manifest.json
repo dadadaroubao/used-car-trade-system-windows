@@ -1,0 +1,34 @@
+[
+  {
+    "id": "J-BX8WmkSVo",
+    "query": "Volkswagen Passat sedan car",
+    "description": null,
+    "alt_description": "Dark blue car's rear with passat emblem",
+    "width": 6000,
+    "height": 4000,
+    "selected_url": "https://images.unsplash.com/photo-1762028158001-afcd96bb9455?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxWb2xrc3dhZ2VuJTIwUGFzc2F0JTIwc2VkYW4lMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjEzMnww&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/dark-blue-cars-rear-with-passat-emblem-J-BX8WmkSVo",
+    "download_location": "https://api.unsplash.com/photos/J-BX8WmkSVo/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxWb2xrc3dhZ2VuJTIwUGFzc2F0JTIwc2VkYW4lMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjEzMnww",
+    "photographer_name": "Willian Cittadin",
+    "photographer_username": "_willpic",
+    "photographer_profile": "https://unsplash.com/@_willpic",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/volkswagen-passat-sedan/01-J-BX8WmkSVo-dark-blue-cars-rear-with-passat-emblem.jpg",
+    "downloaded_at": "2026-04-26T14:02:16Z"
+  },
+  {
+    "id": "k3eavaCrllQ",
+    "query": "Volkswagen Passat sedan car",
+    "description": null,
+    "alt_description": "Dark blue sedan parked at a gas station at night",
+    "width": 6000,
+    "height": 4000,
+    "selected_url": "https://images.unsplash.com/photo-1762028159182-200da179bcbf?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxWb2xrc3dhZ2VuJTIwUGFzc2F0JTIwc2VkYW4lMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjEzMnww&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/dark-blue-sedan-parked-at-a-gas-station-at-night-k3eavaCrllQ",
+    "download_location": "https://api.unsplash.com/photos/k3eavaCrllQ/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxWb2xrc3dhZ2VuJTIwUGFzc2F0JTIwc2VkYW4lMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjEzMnww",
+    "photographer_name": "Willian Cittadin",
+    "photographer_username": "_willpic",
+    "photographer_profile": "https://unsplash.com/@_willpic",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/volkswagen-passat-sedan/02-k3eavaCrllQ-dark-blue-sedan-parked-at-a-gas-station-at-night.jpg",
+    "downloaded_at": "2026-04-26T14:02:20Z"
+  }
+]

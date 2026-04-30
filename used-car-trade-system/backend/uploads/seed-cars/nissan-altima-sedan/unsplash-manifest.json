@@ -1,0 +1,34 @@
+[
+  {
+    "id": "fRgVnFPnJjo",
+    "query": "Nissan Altima sedan car",
+    "description": "Nissan Altima",
+    "alt_description": "white bmw m 3 coupe parked on gray concrete pavement during daytime",
+    "width": 6292,
+    "height": 4195,
+    "selected_url": "https://images.unsplash.com/photo-1581540222194-0def2dda95b8?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxOaXNzYW4lMjBBbHRpbWElMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjA4fDA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/white-bmw-m-3-coupe-parked-on-gray-concrete-pavement-during-daytime-fRgVnFPnJjo",
+    "download_location": "https://api.unsplash.com/photos/fRgVnFPnJjo/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxOaXNzYW4lMjBBbHRpbWElMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjA4fDA",
+    "photographer_name": "Rebecca Lane",
+    "photographer_username": "rebeccajeanettelane",
+    "photographer_profile": "https://unsplash.com/@rebeccajeanettelane",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/nissan-altima-sedan/01-fRgVnFPnJjo-nissan-altima.jpg",
+    "downloaded_at": "2026-04-26T14:03:32Z"
+  },
+  {
+    "id": "4LUDFbjIcqk",
+    "query": "Nissan Altima sedan car",
+    "description": null,
+    "alt_description": "the interior of a car with a steering wheel and dashboard",
+    "width": 3936,
+    "height": 2624,
+    "selected_url": "https://images.unsplash.com/photo-1694344500115-d2dcbc1ea38f?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxOaXNzYW4lMjBBbHRpbWElMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjA4fDA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/the-interior-of-a-car-with-a-steering-wheel-and-dashboard-4LUDFbjIcqk",
+    "download_location": "https://api.unsplash.com/photos/4LUDFbjIcqk/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxOaXNzYW4lMjBBbHRpbWElMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMjA4fDA",
+    "photographer_name": "Anastasiya Badun",
+    "photographer_username": "badun",
+    "photographer_profile": "https://unsplash.com/@badun",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/nissan-altima-sedan/02-4LUDFbjIcqk-the-interior-of-a-car-with-a-steering-wheel-and.jpg",
+    "downloaded_at": "2026-04-26T14:03:36Z"
+  }
+]

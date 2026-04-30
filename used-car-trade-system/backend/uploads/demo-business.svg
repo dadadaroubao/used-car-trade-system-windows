@@ -1,0 +1,13 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#171A1F"/>
+  <rect x="86" y="86" width="1028" height="628" rx="28" stroke="#F0B45F" stroke-width="2" stroke-dasharray="10 14"/>
+  <circle cx="180" cy="654" r="240" fill="#F0B45F" fill-opacity="0.14"/>
+  <rect x="154" y="414" width="726" height="124" rx="60" fill="#F2ECE3"/>
+  <path d="M278 328H638C700.145 328 754.317 364.146 784 416H218C236 362 250 328 278 328Z" fill="#F2ECE3"/>
+  <circle cx="344" cy="556" r="78" fill="#171A1F"/>
+  <circle cx="344" cy="556" r="34" fill="#F2ECE3"/>
+  <circle cx="770" cy="556" r="78" fill="#171A1F"/>
+  <circle cx="770" cy="556" r="34" fill="#F2ECE3"/>
+  <text x="156" y="164" fill="#F2ECE3" font-size="62" font-family="Arial, PingFang SC, sans-serif">EXECUTIVE LINE</text>
+  <text x="156" y="244" fill="#F0B45F" font-size="108" font-family="Arial, PingFang SC, sans-serif">Business Class</text>
+</svg>

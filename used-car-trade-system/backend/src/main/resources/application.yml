@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: used-car-trade-backend
+  datasource:
+    url: jdbc:mysql://VM-24-12-opencloudos:3306/used_car_trade?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&characterEncoding=UTF-8
+    username: used_car_trade
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+  sql:
+    init:
+      mode: never
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    default-enum-type-handler: org.apache.ibatis.type.EnumTypeHandler
+
+app:
+  jwt-secret: used-car-trade-spark-demo-secret-key-2026
+  jwt-expiration-seconds: 86400
+  upload-dir: D:/code/partTime/used-car-trade-system-windows/used-car-trade-system/backend/uploads

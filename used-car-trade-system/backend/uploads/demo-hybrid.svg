@@ -1,0 +1,13 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#12211D"/>
+  <circle cx="166" cy="670" r="320" fill="#87D3A4" fill-opacity="0.18"/>
+  <circle cx="1018" cy="138" r="280" fill="#F0B45F" fill-opacity="0.18"/>
+  <rect x="154" y="418" width="720" height="126" rx="62" fill="#EAF7EF"/>
+  <path d="M264 332H634C697.179 332 754.385 368.435 783 422H206C220 368 234 332 264 332Z" fill="#EAF7EF"/>
+  <circle cx="338" cy="558" r="76" fill="#12211D"/>
+  <circle cx="338" cy="558" r="34" fill="#EAF7EF"/>
+  <circle cx="756" cy="558" r="76" fill="#12211D"/>
+  <circle cx="756" cy="558" r="34" fill="#EAF7EF"/>
+  <text x="150" y="170" fill="#EAF7EF" font-size="64" font-family="Arial, PingFang SC, sans-serif">HYBRID PROFILE</text>
+  <text x="150" y="252" fill="#87D3A4" font-size="108" font-family="Arial, PingFang SC, sans-serif">Economy Drive</text>
+</svg>

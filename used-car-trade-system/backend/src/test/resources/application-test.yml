@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:usedcar;MODE=MySQL;DB_CLOSE_DELAY=-1;DATABASE_TO_UPPER=false
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema-h2.sql
+      data-locations: classpath:data-h2.sql
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    default-enum-type-handler: org.apache.ibatis.type.EnumTypeHandler
+
+app:
+  jwt-secret: test-test-test-test-test-test-test-2026
+  jwt-expiration-seconds: 86400
+  upload-dir: target/test-uploads

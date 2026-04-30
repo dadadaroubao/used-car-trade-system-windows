@@ -1,0 +1,34 @@
+[
+  {
+    "id": "F7Hm_oWuC2g",
+    "query": "sport sedan car",
+    "description": null,
+    "alt_description": "White sedan with white rims parked on street.",
+    "width": 5598,
+    "height": 3732,
+    "selected_url": "https://images.unsplash.com/photo-1776043669128-b6b1f73bd8dd?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxzcG9ydCUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIyMzF8MA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/white-sedan-with-white-rims-parked-on-street-F7Hm_oWuC2g",
+    "download_location": "https://api.unsplash.com/photos/F7Hm_oWuC2g/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxzcG9ydCUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIyMzF8MA",
+    "photographer_name": "Zack Otto",
+    "photographer_username": "zackotto126",
+    "photographer_profile": "https://unsplash.com/@zackotto126",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/lynk-co-03-sedan/01-F7Hm_oWuC2g-white-sedan-with-white-rims-parked-on-street.jpg",
+    "downloaded_at": "2026-04-26T14:03:56Z"
+  },
+  {
+    "id": "_WwqHirxvws",
+    "query": "sport sedan car",
+    "description": null,
+    "alt_description": "silver audi a 4 coupe parked on the street",
+    "width": 6032,
+    "height": 4032,
+    "selected_url": "https://images.unsplash.com/photo-1598889933677-e433366327f6?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxzcG9ydCUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIyMzF8MA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/silver-audi-a-4-coupe-parked-on-the-street-_WwqHirxvws",
+    "download_location": "https://api.unsplash.com/photos/_WwqHirxvws/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxzcG9ydCUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIyMzF8MA",
+    "photographer_name": "Trac Vu",
+    "photographer_username": "tracminhvu",
+    "photographer_profile": "https://unsplash.com/@tracminhvu",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/lynk-co-03-sedan/02-_WwqHirxvws-silver-audi-a-4-coupe-parked-on-the-street.jpg",
+    "downloaded_at": "2026-04-26T14:04:00Z"
+  }
+]

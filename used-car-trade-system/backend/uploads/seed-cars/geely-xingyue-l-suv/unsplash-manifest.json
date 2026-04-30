@@ -1,0 +1,34 @@
+[
+  {
+    "id": "8kcsgLDAETg",
+    "query": "SUV car",
+    "description": "Hyundai Palisade standing on the road in the sunset",
+    "alt_description": "a car parked on a road",
+    "width": 8256,
+    "height": 5225,
+    "selected_url": "https://images.unsplash.com/photo-1650959818516-03d68079f9a0?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxTVVYlMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjE4OHww&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-car-parked-on-a-road-8kcsgLDAETg",
+    "download_location": "https://api.unsplash.com/photos/8kcsgLDAETg/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxTVVYlMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjE4OHww",
+    "photographer_name": "Hyundai Motor Group",
+    "photographer_username": "hyundaimotorgroup",
+    "photographer_profile": "https://unsplash.com/@hyundaimotorgroup",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/geely-xingyue-l-suv/01-8kcsgLDAETg-hyundai-palisade-standing-on-the-road-in-the-sun.jpg",
+    "downloaded_at": "2026-04-26T14:03:11Z"
+  },
+  {
+    "id": "bb6NaemzpGY",
+    "query": "SUV car",
+    "description": "Audi RS Q8",
+    "alt_description": "black sedan on road during daytime",
+    "width": 5744,
+    "height": 3029,
+    "selected_url": "https://images.unsplash.com/photo-1615063029891-497bebd4f03c?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxTVVYlMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjE4OHww&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/black-sedan-on-road-during-daytime-bb6NaemzpGY",
+    "download_location": "https://api.unsplash.com/photos/bb6NaemzpGY/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxTVVYlMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjE4OHww",
+    "photographer_name": "Maksym Tymchyk 🇺🇦",
+    "photographer_username": "maksym_tymchyk",
+    "photographer_profile": "https://unsplash.com/@maksym_tymchyk",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/geely-xingyue-l-suv/02-bb6NaemzpGY-audi-rs-q8.jpg",
+    "downloaded_at": "2026-04-26T14:03:15Z"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "38VALJeTSiQ",
+    "query": "Audi A4 sedan car",
+    "description": null,
+    "alt_description": "Dark sedan with custom wheels at gas station",
+    "width": 6000,
+    "height": 4000,
+    "selected_url": "https://images.unsplash.com/photo-1762028159594-03d92f86b23a?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxBdWRpJTIwQTQlMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMTcwfDA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/dark-sedan-with-custom-wheels-at-gas-station-38VALJeTSiQ",
+    "download_location": "https://api.unsplash.com/photos/38VALJeTSiQ/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxBdWRpJTIwQTQlMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMTcwfDA",
+    "photographer_name": "Willian Cittadin",
+    "photographer_username": "_willpic",
+    "photographer_profile": "https://unsplash.com/@_willpic",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/audi-a4-sedan/01-38VALJeTSiQ-dark-sedan-with-custom-wheels-at-gas-station.jpg",
+    "downloaded_at": "2026-04-26T14:02:54Z"
+  },
+  {
+    "id": "M3PlFVDI67Q",
+    "query": "Audi A4 sedan car",
+    "description": "Silver Audi A4 driving at sunset",
+    "alt_description": "A silver sedan drives on a dirt road at sunset.",
+    "width": 3600,
+    "height": 2400,
+    "selected_url": "https://images.unsplash.com/photo-1767972885648-5f38f305cfe5?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxBdWRpJTIwQTQlMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMTcwfDA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-silver-sedan-drives-on-a-dirt-road-at-sunset-M3PlFVDI67Q",
+    "download_location": "https://api.unsplash.com/photos/M3PlFVDI67Q/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxBdWRpJTIwQTQlMjBzZWRhbiUyMGNhcnxlbnwwfDB8fHwxNzc3MjEyMTcwfDA",
+    "photographer_name": "Sergej Kaldesić",
+    "photographer_username": "kaldesic",
+    "photographer_profile": "https://unsplash.com/@kaldesic",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/audi-a4-sedan/02-M3PlFVDI67Q-silver-audi-a4-driving-at-sunset.jpg",
+    "downloaded_at": "2026-04-26T14:02:56Z"
+  }
+]

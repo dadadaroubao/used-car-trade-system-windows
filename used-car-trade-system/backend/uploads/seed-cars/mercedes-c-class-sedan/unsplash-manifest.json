@@ -1,0 +1,34 @@
+[
+  {
+    "id": "CQLcWInyV18",
+    "query": "Mercedes C Class sedan car",
+    "description": null,
+    "alt_description": "Black mercedes c-class driving on highway at sunset",
+    "width": 7008,
+    "height": 4672,
+    "selected_url": "https://images.unsplash.com/photo-1765446607390-aa61ae857a50?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxNZXJjZWRlcyUyMEMlMjBDbGFzcyUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIxOTd8MA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/black-mercedes-c-class-driving-on-highway-at-sunset-CQLcWInyV18",
+    "download_location": "https://api.unsplash.com/photos/CQLcWInyV18/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxNZXJjZWRlcyUyMEMlMjBDbGFzcyUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIxOTd8MA",
+    "photographer_name": "Dextar Vision",
+    "photographer_username": "photographer_esmihel",
+    "photographer_profile": "https://unsplash.com/@photographer_esmihel",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/mercedes-c-class-sedan/01-CQLcWInyV18-black-mercedes-c-class-driving-on-highway-at-sun.jpg",
+    "downloaded_at": "2026-04-26T14:03:22Z"
+  },
+  {
+    "id": "IB7loQ5s334",
+    "query": "Mercedes C Class sedan car",
+    "description": null,
+    "alt_description": "Black car drives under bridge at sunset",
+    "width": 7008,
+    "height": 4672,
+    "selected_url": "https://images.unsplash.com/photo-1765446607381-f904be20ba97?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxNZXJjZWRlcyUyMEMlMjBDbGFzcyUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIxOTd8MA&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/black-car-drives-under-bridge-at-sunset-IB7loQ5s334",
+    "download_location": "https://api.unsplash.com/photos/IB7loQ5s334/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxNZXJjZWRlcyUyMEMlMjBDbGFzcyUyMHNlZGFuJTIwY2FyfGVufDB8MHx8fDE3NzcyMTIxOTd8MA",
+    "photographer_name": "Dextar Vision",
+    "photographer_username": "photographer_esmihel",
+    "photographer_profile": "https://unsplash.com/@photographer_esmihel",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/mercedes-c-class-sedan/02-IB7loQ5s334-black-car-drives-under-bridge-at-sunset.jpg",
+    "downloaded_at": "2026-04-26T14:03:26Z"
+  }
+]

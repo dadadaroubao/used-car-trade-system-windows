@@ -1,0 +1,34 @@
+[
+  {
+    "id": "-KL2LpQzlog",
+    "query": "BMW 3 Series sedan car",
+    "description": null,
+    "alt_description": "a couple of cars parked next to each other",
+    "width": 5456,
+    "height": 3632,
+    "selected_url": "https://images.unsplash.com/photo-1698715316484-9fe6320606d6?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxCTVclMjAzJTIwU2VyaWVzJTIwc2VkYW4lMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjE1OXww&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-couple-of-cars-parked-next-to-each-other--KL2LpQzlog",
+    "download_location": "https://api.unsplash.com/photos/-KL2LpQzlog/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwxfHxCTVclMjAzJTIwU2VyaWVzJTIwc2VkYW4lMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjE1OXww",
+    "photographer_name": "Vincent Raine",
+    "photographer_username": "neptune279",
+    "photographer_profile": "https://unsplash.com/@neptune279",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/bmw-3-series-sedan/01--KL2LpQzlog-a-couple-of-cars-parked-next-to-each-other.jpg",
+    "downloaded_at": "2026-04-26T14:02:44Z"
+  },
+  {
+    "id": "fGwFQCgLjVY",
+    "query": "BMW 3 Series sedan car",
+    "description": "A blue BMW sports car in Washington D.C.",
+    "alt_description": "A blue car parked on the side of the road",
+    "width": 5874,
+    "height": 3916,
+    "selected_url": "https://images.unsplash.com/photo-1716066242980-c864821b1b67?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxCTVclMjAzJTIwU2VyaWVzJTIwc2VkYW4lMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjE1OXww&ixlib=rb-4.1.0&w=1200&fm=jpg&q=82",
+    "unsplash_url": "https://unsplash.com/photos/a-blue-car-parked-on-the-side-of-the-road-fGwFQCgLjVY",
+    "download_location": "https://api.unsplash.com/photos/fGwFQCgLjVY/download?ixid=M3w4ODk2MDZ8MHwxfHNlYXJjaHwyfHxCTVclMjAzJTIwU2VyaWVzJTIwc2VkYW4lMjBjYXJ8ZW58MHwwfHx8MTc3NzIxMjE1OXww",
+    "photographer_name": "Zoshua Colah",
+    "photographer_username": "zoshuacolah",
+    "photographer_profile": "https://unsplash.com/@zoshuacolah",
+    "local_path": "/Users/zhaoruizhe/Desktop/project/S/基于Spark的二手车交易信息系统的设计与实现/backend/uploads/seed-cars/bmw-3-series-sedan/02-fGwFQCgLjVY-a-blue-bmw-sports-car-in-washington-dc.jpg",
+    "downloaded_at": "2026-04-26T14:02:48Z"
+  }
+]

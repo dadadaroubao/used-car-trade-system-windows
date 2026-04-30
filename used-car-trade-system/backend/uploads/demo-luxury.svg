@@ -1,0 +1,13 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#1D1511"/>
+  <circle cx="240" cy="180" r="280" fill="#FFCC80" fill-opacity="0.16"/>
+  <circle cx="960" cy="640" r="280" fill="#C5A46D" fill-opacity="0.14"/>
+  <rect x="156" y="414" width="744" height="126" rx="63" fill="#F8F2EA"/>
+  <path d="M270 322H660C722.85 322 781.017 355.385 812 414H214C226 362 242 322 270 322Z" fill="#F8F2EA"/>
+  <circle cx="344" cy="558" r="78" fill="#1D1511"/>
+  <circle cx="344" cy="558" r="36" fill="#F8F2EA"/>
+  <circle cx="796" cy="558" r="78" fill="#1D1511"/>
+  <circle cx="796" cy="558" r="36" fill="#F8F2EA"/>
+  <text x="160" y="166" fill="#F8F2EA" font-size="64" font-family="Arial, PingFang SC, sans-serif">PREMIUM SELECT</text>
+  <text x="160" y="248" fill="#FFCC80" font-size="110" font-family="Arial, PingFang SC, sans-serif">Luxury Line</text>
+</svg>

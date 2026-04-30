@@ -1,0 +1,107 @@
+# =========================
+# 通用系统与编辑器文件
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# 日志、临时文件、缓存
+# =========================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+~$*
+
+# =========================
+# 本地环境与敏感配置
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.tox/
+.nox/
+.venv/
+venv/
+
+# =========================
+# Spark / Hadoop 本地运行产物
+# =========================
+spark-warehouse/
+metastore_db/
+derby.log
+
+# =========================
+# Node / 前端构建产物
+# =========================
+node_modules/
+used-car-trade-system/frontend/node_modules/
+used-car-trade-system/frontend/dist/
+used-car-trade-system/frontend/.vite/
+coverage/
+
+# =========================
+# Java / Maven / Spring Boot
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+
+used-car-trade-system/backend/target/
+used-car-trade-system/backend/.m2/
+
+# =========================
+# 后端上传文件
+# 保留演示用 svg，忽略运行时上传内容
+# =========================
+used-car-trade-system/backend/uploads/*
+!used-car-trade-system/backend/uploads/demo-*.svg
+!used-car-trade-system/backend/uploads/seed-cars/
+!used-car-trade-system/backend/uploads/seed-cars/**
+
+# =========================
+# spark-jobs 数据与输出
+# 这些目录下主要是抓取结果、ETL 结果、调试页、模型输出
+# 通常不应提交到 Git
+# =========================
+spark-jobs/data/sources/
+spark-jobs/data/output/
+spark-jobs/data/etl/
+spark-jobs/data/models/
+spark-jobs/output/
+spark-jobs/models/
+
+# 保留目录结构占位文件时可取消下面规则
+!spark-jobs/data/.gitkeep
+!spark-jobs/data/sources/.gitkeep
+!spark-jobs/data/output/.gitkeep
+!spark-jobs/data/etl/.gitkeep
+!spark-jobs/data/models/.gitkeep
+
+# =========================
+# 可选数据库与本地导出文件
+# =========================
+*.sqlite3
+*.db
+*.sql.gz
+*.csv.tmp
